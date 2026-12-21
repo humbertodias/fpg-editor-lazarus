@@ -2,6 +2,8 @@
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue?logo=bookstack)](https://deepwiki.com/humbertodias/fpg-editor-lazarus)
 ![GitHub all downloads](https://img.shields.io/github/downloads/humbertodias/fpg-editor-lazarus/total)
 
+DEPRECATED use https://github.com/humbertodias/fpg-editor instead
+
 # FPG Editor
 
 **FPG Editor** is a cross-platform desktop application for editing **FPG**, **FNT** and **PRG** files used in [BennuGD](https://www.bennugd.org/), [Fenix](https://fenix.divsite.net) and related game engines.
